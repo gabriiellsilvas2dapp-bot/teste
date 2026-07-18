@@ -1,0 +1,8 @@
+{
+  "name": "Gelato Club",
+  "description": "Programa de fidelidade para sorveteria com app do cliente e painel do lojista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
